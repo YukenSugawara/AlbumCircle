@@ -1,0 +1,37 @@
+# macOS metadata
+.DS_Store
+._*
+
+# Xcode per-user settings and UI state
+xcuserdata/
+*.xcuserstate
+
+# Build products and test results
+/build/
+/DerivedData/
+*.xcarchive/
+*.xcresult/
+*.ipa
+*.dSYM/
+*.dSYM.zip
+
+# Swift Package Manager local build/cache files
+.build/
+.swiftpm/
+
+# Local environment variables and signing credentials
+.env
+.env.*
+!.env.example
+!.env.sample
+*.p12
+*.p8
+*.mobileprovision
+*.provisionprofile
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+
+# Keep shared Xcode schemes and Package.resolved under version control.
